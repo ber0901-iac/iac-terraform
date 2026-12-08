@@ -8,12 +8,12 @@
 
 output "subnet_id" {
   description = "ID til subnettet."
-  value       = azurerm_subnet.this.id
+  value       = azurerm_subnet.app.id
 }
 
 output "subnet_name" {
   description = "Navnet på subnettet."
-  value       = azurerm_subnet.this.name
+  value       = azurerm_subnet.app.name
 }
 
 output "vnet_id" {
